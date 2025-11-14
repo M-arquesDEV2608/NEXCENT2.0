@@ -57,7 +57,7 @@ p{
     color: var(--color-neutral-Grey);
 }
 
-.btn-Primary{
+.btn-Primary {
     background-color: var(--color-Primary);
     padding: 14px 32px;
     border-radius: 4px;

@@ -6,5 +6,5 @@ git config --global user.email arthurmarquesduartesilva@gmail.com
 git add .
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/M-arquesDEV2608/NEXCENT2.0.git
+git remote add origin https://github.com/M-arquesDEV2608/NEXCENTE3.0.git
 git push -u origin main

@@ -99,3 +99,67 @@ main{
     justify-content: center;
 }
 /* FIM OUR CLIENTS */
+
+/* MANAGE SYSTEM */
+.manage-system{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.content-manage-system{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.content-manage-system h2{
+    width: 542px;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: column;
+    gap: 127.5px;
+}
+.cards-container article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 299px;
+    padding: 24px 16px;
+    box-shadow: 0 2px 4px rgba(174, 172, 172, 0.53)
+}
+.cards-container article:hover{
+    box-shadow: 0 2px 4px rgba(174, 172, 172, 0.53);
+    transform: translateY(-8px);
+}
+/* FIM MANAGE SYSTEM */
+
+/* PELLENTESQUE */
+.pellentesque {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-neutral-silver);
+    gap: 32px;
+    padding: 32px 0px;
+    margin-top: 94.6px;
+}
+
+.pellentesque h2{
+    text-align: center;
+    font-size var(--font-headline-1-size);
+    width: 722px;   
+}
+.pellentesque a{
+    display: flex;
+    align-self: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--color-neutral-white);
+    
+}
+/* FIM PELLENTESQUE */
+
